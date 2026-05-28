@@ -1,0 +1,37 @@
+# MediBrief 로컬 스택.
+# 기본은 SQLite (backend 단독 실행) 이지만, Postgres+pgvector 경로도 제공한다.
+# 단순 데모: `docker compose up backend frontend` (SQLite, db 불필요)
+# 확장(벡터 검색 v2): `docker compose --profile pg up` 후 DATABASE_URL 을 db 로 변경
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    profiles: ["pg"]
+    environment:
+      POSTGRES_USER: medibrief
+      POSTGRES_PASSWORD: medibrief
+      POSTGRES_DB: medibrief
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  backend:
+    build: ./backend
+    env_file:
+      - ./backend/.env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+
+  frontend:
+    build: ./frontend
+    environment:
+      NEXT_PUBLIC_API_BASE: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:

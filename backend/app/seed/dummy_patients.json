@@ -1,0 +1,54 @@
+[
+  {
+    "id": "kim",
+    "did": "did:omn:patient-kim",
+    "name": "김응급",
+    "age": 45,
+    "sex": "M",
+    "blood_type": "A+",
+    "emergency_contact": "010-1111-2222 (배우자)",
+    "emr_items": [
+      {"kind": "diagnosis", "code": "I25", "label": "관상동맥질환 (CAD)", "timestamp": "2021-03", "item_metadata": {"abbr": "CAD"}},
+      {"kind": "diagnosis", "code": "I10", "label": "고혈압 (HTN)", "timestamp": "2018-06", "item_metadata": {"abbr": "HTN", "risk": "HTN"}},
+      {"kind": "diagnosis", "code": "E78", "label": "고지혈증 (Dyslipidemia)", "timestamp": "2020-01", "item_metadata": {"abbr": "dyslipidemia", "risk": "dyslipidemia"}},
+      {"kind": "medication", "code": "antiplatelet", "label": "Aspirin 100mg", "value": "1일 1회", "timestamp": "2021-03", "item_metadata": {"class": "antiplatelet", "atc": "B01AC06"}},
+      {"kind": "medication", "code": "statin", "label": "Atorvastatin 20mg", "value": "1일 1회", "timestamp": "2020-01", "item_metadata": {"class": "statin"}},
+      {"kind": "test", "code": "ECG", "label": "ECG: ST depression (V4-V6)", "timestamp": "2025-09", "item_metadata": {}},
+      {"kind": "history", "code": "smoking", "label": "흡연력 15년 (1갑/일)", "timestamp": "2010", "item_metadata": {"risk": "smoking"}}
+    ]
+  },
+  {
+    "id": "park",
+    "did": "did:omn:patient-park",
+    "name": "박위험",
+    "age": 72,
+    "sex": "F",
+    "blood_type": "B+",
+    "emergency_contact": "010-3333-4444 (자녀)",
+    "emr_items": [
+      {"kind": "diagnosis", "code": "I48", "label": "심방세동 (AFib)", "timestamp": "2019-05", "item_metadata": {"abbr": "AFib", "risk": "AFib"}},
+      {"kind": "diagnosis", "code": "I10", "label": "고혈압 (HTN)", "timestamp": "2010-01", "item_metadata": {"abbr": "HTN", "risk": "HTN"}},
+      {"kind": "diagnosis", "code": "I63", "label": "뇌경색 과거력 (CVA)", "timestamp": "2024-02", "item_metadata": {"abbr": "CVA", "risk": "prior_stroke"}},
+      {"kind": "medication", "code": "anticoagulant", "label": "Warfarin 5mg", "value": "1일 1회", "timestamp": "2019-05", "item_metadata": {"class": "anticoagulant", "atc": "B01AA03"}},
+      {"kind": "medication", "code": "antihypertensive", "label": "Amlodipine 5mg", "value": "1일 1회", "timestamp": "2010-01", "item_metadata": {"class": "antihypertensive"}},
+      {"kind": "device", "code": "pacemaker", "label": "심박조율기 (Pacemaker)", "timestamp": "2021-08", "item_metadata": {}},
+      {"kind": "directive", "code": "dnr", "label": "DNR (사전연명의료의향서)", "timestamp": "2023-11", "item_metadata": {}},
+      {"kind": "test", "code": "INR", "label": "INR 2.8 (치료 범위)", "timestamp": "2025-04", "item_metadata": {}}
+    ]
+  },
+  {
+    "id": "lee",
+    "did": "did:omn:patient-lee",
+    "name": "이임산",
+    "age": 28,
+    "sex": "F",
+    "blood_type": "O-",
+    "emergency_contact": "010-5555-6666 (배우자)",
+    "emr_items": [
+      {"kind": "diagnosis", "code": "pregnancy", "label": "임신 22주 (G2P1)", "timestamp": "2026-01", "item_metadata": {"risk": "pregnancy"}},
+      {"kind": "allergy", "code": "penicillin", "label": "Penicillin 아나필락시스", "timestamp": "2015-07", "item_metadata": {"severity": "anaphylaxis"}},
+      {"kind": "diagnosis", "code": "J45", "label": "천식 (Asthma)", "timestamp": "2012-03", "item_metadata": {"abbr": "asthma", "risk": "asthma"}},
+      {"kind": "medication", "code": "bronchodilator", "label": "Salbutamol 흡입제", "value": "필요 시", "timestamp": "2012-03", "item_metadata": {"class": "bronchodilator"}}
+    ]
+  }
+]
